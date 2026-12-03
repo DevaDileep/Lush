@@ -1,39 +1,48 @@
-# Lush
+# Lush — Restaurant Website
 
-A simple static multi-page website (HTML/CSS) for a restaurant/food demo. The repository contains an index page, multiple food pages, a login page, and CSS stylesheets.
+A static, multi-page restaurant and food website built with HTML and CSS as a front-end coursework project.
 
-## Contents
+## Pages and assets
 
-- index.html — main site homepage
-- login.html — login page (static form)
-- food.html, food2.html .. food6.html — menu/food pages
-- html(N).html — many numbered HTML pages (possible duplicates or variations)
-- cse326(lushstyle).css, lushcss.css — stylesheets
-- .gitattributes — git attributes file
+- `index.html` — main landing page
+- `login.html` — static login interface
+- `food.html` through `food6.html` — food/menu pages
+- `html(1).html` through `html(96).html` — additional numbered HTML pages
+- `cse326(lushstyle).css` and `lushcss.css` — stylesheets
 
-Note: The repository contains many similarly named files (html(1).html ... html(96).html). Consider consolidating these into a clearer folder structure and using templates.
+The numbered pages are retained as they exist in the project. They may represent iterations or separate page designs; inspect them before consolidating or deleting anything.
 
-## How to view
+## Run locally
 
-1. Clone the repo:
-   git clone https://github.com/abhinav-dasari/Lush.git
-2. Open `index.html` in a browser, or run a simple local server:
-   python3 -m http.server
-   then visit http://localhost:8000
+No package installation is required.
 
-## Suggested improvements
+1. Clone the repository:
 
-- Clean up and rename files to remove parentheses and numbered duplicates (e.g., move repeated pages into a `pages/` directory).
-- Combine and refactor repeated HTML into templates (use a static site generator or simple server-side includes).
-- Merge and organize CSS. Remove unused styles and add responsive layout (media queries).
-- Add accessibility improvements: semantic HTML5 tags, alt text for images, form labels, and proper heading order.
-- Validate HTML/CSS and optimize images for performance.
-- Add a LICENSE and CONTRIBUTING.md if you plan to accept contributions.
+   ```bash
+   git clone https://github.com/DevaDileep/Lush.git
+   cd Lush
+   ```
 
-## Contact
+2. Open `index.html` in a browser, or start a local static server:
 
-Repo owner: abhinav-dasari
+   ```bash
+   python3 -m http.server 8000
+   ```
 
-----
+3. Visit http://localhost:8000.
 
-This README was generated and added by GitHub Copilot. It includes a brief analysis of repository contents and recommendations for next steps.
+## Suggested next steps
+
+- Group related pages into a clearly named `pages/` directory.
+- Replace repeated markup with reusable templates/components if the project is migrated to a framework.
+- Consolidate stylesheets after checking for conflicting selectors.
+- Add responsive layouts, accessible form labels, meaningful image alt text, and consistent navigation.
+- Add screenshots showing the main page and menu experience.
+
+## Project type
+
+Front-end website / HTML and CSS coursework.
+
+## License
+
+No license is currently specified.
